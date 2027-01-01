@@ -190,7 +190,7 @@ int mazeRequiredChests = 2;
 unsigned long mazeStatusUntil = 0;
 
 // =====================================================
-// BLACKJACK (Gizli kombinasyon kaldirildi; 9 tusu acar)
+//(Gizli kombinasyon; 9 tusu acar)
 // =====================================================
 int bjMoney = 500;
 int bjGold = 0;
@@ -204,14 +204,14 @@ int bjBet = 50;
 String bjMessage = "YUKARI=KART ASAGI=KAL";
 bool bjGameOver = false;
 
-// Kart dagitimi animasyonu icin durum.
+//  animasyonu icin durum.
 bool bjAnimActive = false;
 bool bjAnimDealer = false;
 int bjAnimIndex = -1;
 int bjAnimX = 0;
 int bjAnimY = 0;
 
-// Blackjack masasi renkleri (RGB565).
+// oyun masasi renkleri (RGB565).
 const uint16_t BJ_FELT = 0x0328;
 const uint16_t BJ_FELT_DARK = 0x01E5;
 const uint16_t BJ_GOLD = 0xFEA0;
